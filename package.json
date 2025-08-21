@@ -1,0 +1,32 @@
+{
+  "name": "bookshelft_rest_api",
+  "version": "1.0.0",
+  "description": "A simple RESTful API for managing a bookshelf system, built with Node.js and Hapi.js. Provides endpoints to create, read, update, and delete book data. Designed as a learning project to practice back-end development fundamentals.",
+  "license": "MIT",
+  "author": {
+    "name": "Muhammad Abubakar Siddiq",
+    "email": "mas.abbe@gmail.com"
+  },
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "postman collection run Bookshelf\\ API\\ Test.postman_collection.json -e Bookshelf\\ API\\ Test.postman_environment.json",
+    "start": "NODE_ENV=development node ./src/index.js",
+    "lint": "eslint ./src",
+    "lint:fix": "eslint ./src --fix"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@hapi/hapi": "^21.4.3",
+    "dotenv": "^17.2.1",
+    "joi": "^18.0.1",
+    "nanoid": "^3.3.11",
+    "qs": "^6.14.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.33.0",
+    "eslint": "^9.33.0",
+    "eslint-config-dicodingacademy": "^0.9.5",
+    "globals": "^16.3.0"
+  }
+}
